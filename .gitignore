@@ -1,0 +1,5 @@
+*
+!.gitignore
+!README.md
+!lab1.c
+!lab1.patch
